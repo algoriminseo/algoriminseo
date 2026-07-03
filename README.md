@@ -1,9 +1,7 @@
 <h1> Hi! I am Minseo Kim. </h1>
 
-<p> University student who hope to become AI Researcher</p>
+<p> Employer working at Hyundai Mobis</p>
 <dl>
- <dt> I’m currently Computer Science student.</dt>
-  <dt> I’m currently managing backend services.
   <dt> I love watching EPL.</dt>
   <dt> How to contact me: </dt>
      <dd>Email: <a href = "mailto:minseohappy07@gmail.com">minseohappy07@gmail.com</a></dd>
