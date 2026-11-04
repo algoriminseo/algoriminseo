@@ -1,6 +1,6 @@
 <h1> Hi! I am Minseo Kim. </h1>
 
-<p> Employer working at Hyundai Mobis</p>
+<p> MES administrator working at Hyundai Mobis</p>
 <dl>
   <dt> I love watching EPL.</dt>
   <dt> How to contact me: </dt>
