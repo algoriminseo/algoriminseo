@@ -6,17 +6,21 @@ I support manufacturing execution systems for battery production and build tools
 
 [Portfolio](https://www.minseodevportfolio.com/) · [LinkedIn](https://www.linkedin.com/in/minseo-kim-22a3942a3/) · [Email](mailto:minseohappy07@gmail.com)
 
-## Selected projects
+## Tech stack
 
-| Project | What I built |
+| Area | Technologies |
 | --- | --- |
-| [NG Message Monitoring](https://www.minseodevportfolio.com/#mes-ng) | A C# and SQL Server dashboard that deduplicates NG messages and refreshes them by battery production line. |
-| [WindowWise](https://github.com/algoriminseo/WindowWise) | A Windows utility where I built SQLite-backed clipboard history, rule-based download organization, and WebRTC file sharing features. |
-| [SAM](https://www.minseodevportfolio.com/#sam) | A Stony Brook University administration dashboard. I integrated course data and built backend APIs for degree requirements. |
+| Languages | C#, Java, TypeScript, JavaScript, Python, SQL |
+| Windows and manufacturing | .NET, WPF, manufacturing execution systems (MES) |
+| Frontend | React, Next.js, HTML, CSS |
+| Backend | ASP.NET Core, Spring Boot, Node.js, Express.js |
+| Databases | Microsoft SQL Server (MSSQL), SQLite, MySQL |
+| Cloud and CI | Docker, GitHub Actions, AWS, Cloudflare |
+| Authentication and networking | Auth0, WebRTC, STUN/TURN |
+| Machine learning | PyTorch, CUDA |
 
-## Technologies
+I have also studied C, AssemblyScript, and OCaml.
 
-- **Desktop and manufacturing** · C#, .NET, WPF, SQL Server, SQLite
-- **Web and backend** · TypeScript, Next.js, React, Java, Spring Boot
-- **Delivery and connectivity** · Docker, GitHub Actions, WebRTC
+## GitHub contributions
 
+[![GitHub contribution activity for algoriminseo](https://gitshine.com/graph?username=algoriminseo&theme=tokyo-night&hide_border=true)](https://github.com/algoriminseo#contribution-graph)
